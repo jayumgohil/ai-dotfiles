@@ -1,0 +1,8 @@
+git config --global credential.personal.namespace personal
+git config --global credential.personal.name "Jayesh Gohil"
+git config --global credential.personal.email "jayumgohil@gmail.com"
+git config --global credential.personal.helper manager
+git config --global credential.work.namespace work
+git config --global credential.work.name "Jayesh Gohil"
+git config --global credential.work.email "jayeshgohil@microsoft.com"
+git config --global credential.work.helper manager

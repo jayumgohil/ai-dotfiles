@@ -1,0 +1,27 @@
+# Cursor Rules — Jayesh Gohil
+# Import from shared instructions for consistency across AI tools.
+#
+# Copy or symlink this to ~/.cursorrules or project root.
+
+# See ../shared/instructions.md for full details. Key points:
+
+## Communication
+- Concise. Sacrifice grammar for brevity.
+- State which repo/module findings belong to.
+
+## Workflow
+- Plan before code. Get approval on non-trivial changes.
+- One concern per change. No refactoring mixed with features.
+- Track work in docs/<branch>/ or .agentlog/<branch>/.
+
+## Quality
+- No "done" without build/test evidence.
+- Fix = complete fix. Reproduce first. Root cause, not symptom.
+- Confidence ≥80% before acting. Security ≥90%.
+
+## Code Style (C++ projects)
+- snake_case, Allman braces, RAII, no exceptions, no lambdas.
+- No magic numbers. No TODO in code. Comments explain "why".
+
+## Git
+- Read-only by default. Never push/commit without explicit request.
